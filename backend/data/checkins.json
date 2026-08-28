@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "6b4ca138c084657935",
+    "userId": "38431d48c08b8c7256",
+    "channel": "web_portal",
+    "text": "I feel okay today, a bit tired but stable.",
+    "mood": 3,
+    "distressScore": 21,
+    "riskLevel": "low",
+    "breakdown": {
+      "textScore": 7,
+      "moodScore": 50,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 20,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "tired",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "stable",
+        "category": "positive"
+      },
+      {
+        "term": "okay",
+        "category": "positive"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "low",
+      "combinedScore": 21,
+      "reasons": [
+        "No significant distress signals detected in this check-in."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 4,
+        "action": "Continue routine periodic monitoring",
+        "category": "monitoring"
+      }
+    ],
+    "createdAt": "2026-08-13T19:03:22.825Z"
+  },
+  {
+    "id": "fdef8ad3b60af9abf5",
+    "userId": "38431d48c08b8c7256",
+    "channel": "web_portal",
+    "text": "I am very worried about the court delay and financial pressure.",
+    "mood": 2,
+    "distressScore": 45,
+    "riskLevel": "moderate",
+    "breakdown": {
+      "textScore": 48,
+      "moodScore": 75,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 20,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "worried",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "delay",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "financial",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "pressure",
+        "category": "moderate_distress"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "moderate",
+      "combinedScore": 45,
+      "reasons": [
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 2,
+        "action": "Fast-track compensation/financial assistance review",
+        "category": "financial"
+      },
+      {
+        "priority": 3,
+        "action": "Schedule routine counselling check-in this week",
+        "category": "counselling"
+      },
+      {
+        "priority": 3,
+        "action": "Legal aid coordination — case status update to victim",
+        "category": "legal"
+      }
+    ],
+    "createdAt": "2026-08-16T19:03:22.827Z"
+  },
+  {
+    "id": "cda267cb4040feb30b",
+    "userId": "38431d48c08b8c7256",
+    "channel": "web_portal",
+    "text": "I have been threatened again, I feel unsafe and scared.",
+    "mood": 1,
+    "distressScore": 67,
+    "riskLevel": "high",
+    "breakdown": {
+      "textScore": 85,
+      "moodScore": 100,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 20,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "threatened",
+        "category": "high_distress"
+      },
+      {
+        "term": "threat",
+        "category": "high_distress"
+      },
+      {
+        "term": "scared",
+        "category": "high_distress"
+      },
+      {
+        "term": "unsafe",
+        "category": "high_distress"
+      },
+      {
+        "term": "unsafe",
+        "category": "high_distress"
+      },
+      {
+        "term": "safe",
+        "category": "positive"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "high",
+      "combinedScore": 67,
+      "reasons": [
+        "High-distress terms found (e.g. fear, threats, isolation).",
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 1,
+        "action": "Review witness protection / relocation support eligibility",
+        "category": "protection"
+      },
+      {
+        "priority": 2,
+        "action": "Schedule counselling session within 48 hours",
+        "category": "counselling"
+      }
+    ],
+    "createdAt": "2026-08-19T19:03:22.829Z"
+  },
+  {
+    "id": "ae42444c3184e79bbb",
+    "userId": "38431d48c08b8c7256",
+    "channel": "web_portal",
+    "text": "Feeling supported after the counselling session, a little hopeful.",
+    "mood": 4,
+    "distressScore": 11,
+    "riskLevel": "low",
+    "breakdown": {
+      "textScore": 0,
+      "moodScore": 25,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 20,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "hopeful",
+        "category": "positive"
+      },
+      {
+        "term": "supported",
+        "category": "positive"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "low",
+      "combinedScore": 11,
+      "reasons": [
+        "No significant distress signals detected in this check-in."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 4,
+        "action": "Continue routine periodic monitoring",
+        "category": "monitoring"
+      }
+    ],
+    "createdAt": "2026-08-22T19:03:22.833Z"
+  },
+  {
+    "id": "4c080afbf666557849",
+    "userId": "38431d48c08b8c7256",
+    "channel": "web_portal",
+    "text": "I cant sleep, I keep having nightmares and feel isolated.",
+    "mood": 1,
+    "distressScore": 59,
+    "riskLevel": "high",
+    "breakdown": {
+      "textScore": 65,
+      "moodScore": 100,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 20,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "isolated",
+        "category": "high_distress"
+      },
+      {
+        "term": "cant sleep",
+        "category": "high_distress"
+      },
+      {
+        "term": "nightmares",
+        "category": "high_distress"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "high",
+      "combinedScore": 59,
+      "reasons": [
+        "High-distress terms found (e.g. fear, threats, isolation).",
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 2,
+        "action": "Schedule counselling session within 48 hours",
+        "category": "counselling"
+      },
+      {
+        "priority": 2,
+        "action": "Community rehabilitation / social reintegration support",
+        "category": "rehabilitation"
+      }
+    ],
+    "createdAt": "2026-08-25T19:03:22.836Z"
+  },
+  {
+    "id": "a88fde9dc9864d70e3",
+    "userId": "06595f5ac5759f5d52",
+    "channel": "web_portal",
+    "text": "I feel okay today, a bit tired but stable.",
+    "mood": 3,
+    "distressScore": 25,
+    "riskLevel": "low",
+    "breakdown": {
+      "textScore": 7,
+      "moodScore": 50,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 50,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "tired",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "stable",
+        "category": "positive"
+      },
+      {
+        "term": "okay",
+        "category": "positive"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "low",
+      "combinedScore": 25,
+      "reasons": [
+        "No significant distress signals detected in this check-in."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 4,
+        "action": "Continue routine periodic monitoring",
+        "category": "monitoring"
+      }
+    ],
+    "createdAt": "2026-08-13T19:03:22.883Z"
+  },
+  {
+    "id": "91e52dcf3db757cbd8",
+    "userId": "06595f5ac5759f5d52",
+    "channel": "web_portal",
+    "text": "I am very worried about the court delay and financial pressure.",
+    "mood": 2,
+    "distressScore": 49,
+    "riskLevel": "moderate",
+    "breakdown": {
+      "textScore": 48,
+      "moodScore": 75,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 50,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "worried",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "delay",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "financial",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "pressure",
+        "category": "moderate_distress"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "moderate",
+      "combinedScore": 49,
+      "reasons": [
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 2,
+        "action": "Fast-track compensation/financial assistance review",
+        "category": "financial"
+      },
+      {
+        "priority": 3,
+        "action": "Schedule routine counselling check-in this week",
+        "category": "counselling"
+      },
+      {
+        "priority": 3,
+        "action": "Legal aid coordination — case status update to victim",
+        "category": "legal"
+      }
+    ],
+    "createdAt": "2026-08-16T19:03:22.886Z"
+  },
+  {
+    "id": "bd7f37f11774a3db4f",
+    "userId": "06595f5ac5759f5d52",
+    "channel": "web_portal",
+    "text": "I have been threatened again, I feel unsafe and scared.",
+    "mood": 1,
+    "distressScore": 72,
+    "riskLevel": "high",
+    "breakdown": {
+      "textScore": 85,
+      "moodScore": 100,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 50,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "threatened",
+        "category": "high_distress"
+      },
+      {
+        "term": "threat",
+        "category": "high_distress"
+      },
+      {
+        "term": "scared",
+        "category": "high_distress"
+      },
+      {
+        "term": "unsafe",
+        "category": "high_distress"
+      },
+      {
+        "term": "unsafe",
+        "category": "high_distress"
+      },
+      {
+        "term": "safe",
+        "category": "positive"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "high",
+      "combinedScore": 72,
+      "reasons": [
+        "High-distress terms found (e.g. fear, threats, isolation).",
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 1,
+        "action": "Review witness protection / relocation support eligibility",
+        "category": "protection"
+      },
+      {
+        "priority": 2,
+        "action": "Schedule counselling session within 48 hours",
+        "category": "counselling"
+      }
+    ],
+    "createdAt": "2026-08-19T19:03:22.888Z"
+  },
+  {
+    "id": "0ed492f6121da71ce4",
+    "userId": "06595f5ac5759f5d52",
+    "channel": "web_portal",
+    "text": "Feeling supported after the counselling session, a little hopeful.",
+    "mood": 4,
+    "distressScore": 15,
+    "riskLevel": "low",
+    "breakdown": {
+      "textScore": 0,
+      "moodScore": 25,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 50,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "hopeful",
+        "category": "positive"
+      },
+      {
+        "term": "supported",
+        "category": "positive"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "low",
+      "combinedScore": 15,
+      "reasons": [
+        "No significant distress signals detected in this check-in."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 4,
+        "action": "Continue routine periodic monitoring",
+        "category": "monitoring"
+      }
+    ],
+    "createdAt": "2026-08-22T19:03:22.892Z"
+  },
+  {
+    "id": "3a6a287d619bcdfca4",
+    "userId": "06595f5ac5759f5d52",
+    "channel": "web_portal",
+    "text": "I cant sleep, I keep having nightmares and feel isolated.",
+    "mood": 1,
+    "distressScore": 64,
+    "riskLevel": "high",
+    "breakdown": {
+      "textScore": 65,
+      "moodScore": 100,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 50,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "isolated",
+        "category": "high_distress"
+      },
+      {
+        "term": "cant sleep",
+        "category": "high_distress"
+      },
+      {
+        "term": "nightmares",
+        "category": "high_distress"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "high",
+      "combinedScore": 64,
+      "reasons": [
+        "High-distress terms found (e.g. fear, threats, isolation).",
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 2,
+        "action": "Schedule counselling session within 48 hours",
+        "category": "counselling"
+      },
+      {
+        "priority": 2,
+        "action": "Community rehabilitation / social reintegration support",
+        "category": "rehabilitation"
+      }
+    ],
+    "createdAt": "2026-08-25T19:03:22.896Z"
+  },
+  {
+    "id": "5b684fd4ac36c17714",
+    "userId": "8a1a5ab858e287e090",
+    "channel": "web_portal",
+    "text": "I feel okay today, a bit tired but stable.",
+    "mood": 3,
+    "distressScore": 21,
+    "riskLevel": "low",
+    "breakdown": {
+      "textScore": 7,
+      "moodScore": 50,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 20,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "tired",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "stable",
+        "category": "positive"
+      },
+      {
+        "term": "okay",
+        "category": "positive"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "low",
+      "combinedScore": 21,
+      "reasons": [
+        "No significant distress signals detected in this check-in."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 4,
+        "action": "Continue routine periodic monitoring",
+        "category": "monitoring"
+      }
+    ],
+    "createdAt": "2026-08-13T19:03:22.943Z"
+  },
+  {
+    "id": "30e37fc4d410a77db4",
+    "userId": "8a1a5ab858e287e090",
+    "channel": "web_portal",
+    "text": "I am very worried about the court delay and financial pressure.",
+    "mood": 2,
+    "distressScore": 45,
+    "riskLevel": "moderate",
+    "breakdown": {
+      "textScore": 48,
+      "moodScore": 75,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 20,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "worried",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "delay",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "financial",
+        "category": "moderate_distress"
+      },
+      {
+        "term": "pressure",
+        "category": "moderate_distress"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "moderate",
+      "combinedScore": 45,
+      "reasons": [
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 2,
+        "action": "Fast-track compensation/financial assistance review",
+        "category": "financial"
+      },
+      {
+        "priority": 3,
+        "action": "Schedule routine counselling check-in this week",
+        "category": "counselling"
+      },
+      {
+        "priority": 3,
+        "action": "Legal aid coordination — case status update to victim",
+        "category": "legal"
+      }
+    ],
+    "createdAt": "2026-08-16T19:03:22.945Z"
+  },
+  {
+    "id": "9ad49964e4350fd8c1",
+    "userId": "8a1a5ab858e287e090",
+    "channel": "web_portal",
+    "text": "I have been threatened again, I feel unsafe and scared.",
+    "mood": 1,
+    "distressScore": 67,
+    "riskLevel": "high",
+    "breakdown": {
+      "textScore": 85,
+      "moodScore": 100,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 20,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "threatened",
+        "category": "high_distress"
+      },
+      {
+        "term": "threat",
+        "category": "high_distress"
+      },
+      {
+        "term": "scared",
+        "category": "high_distress"
+      },
+      {
+        "term": "unsafe",
+        "category": "high_distress"
+      },
+      {
+        "term": "unsafe",
+        "category": "high_distress"
+      },
+      {
+        "term": "safe",
+        "category": "positive"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "high",
+      "combinedScore": 67,
+      "reasons": [
+        "High-distress terms found (e.g. fear, threats, isolation).",
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 1,
+        "action": "Review witness protection / relocation support eligibility",
+        "category": "protection"
+      },
+      {
+        "priority": 2,
+        "action": "Schedule counselling session within 48 hours",
+        "category": "counselling"
+      }
+    ],
+    "createdAt": "2026-08-19T19:03:22.947Z"
+  },
+  {
+    "id": "7fbd209187a1cd5c41",
+    "userId": "8a1a5ab858e287e090",
+    "channel": "web_portal",
+    "text": "Feeling supported after the counselling session, a little hopeful.",
+    "mood": 4,
+    "distressScore": 11,
+    "riskLevel": "low",
+    "breakdown": {
+      "textScore": 0,
+      "moodScore": 25,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 20,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "hopeful",
+        "category": "positive"
+      },
+      {
+        "term": "supported",
+        "category": "positive"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "low",
+      "combinedScore": 11,
+      "reasons": [
+        "No significant distress signals detected in this check-in."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 4,
+        "action": "Continue routine periodic monitoring",
+        "category": "monitoring"
+      }
+    ],
+    "createdAt": "2026-08-22T19:03:22.951Z"
+  },
+  {
+    "id": "6fe9e4d7220caf8927",
+    "userId": "8a1a5ab858e287e090",
+    "channel": "web_portal",
+    "text": "I cant sleep, I keep having nightmares and feel isolated.",
+    "mood": 1,
+    "distressScore": 59,
+    "riskLevel": "high",
+    "breakdown": {
+      "textScore": 65,
+      "moodScore": 100,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 20,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "isolated",
+        "category": "high_distress"
+      },
+      {
+        "term": "cant sleep",
+        "category": "high_distress"
+      },
+      {
+        "term": "nightmares",
+        "category": "high_distress"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "high",
+      "combinedScore": 59,
+      "reasons": [
+        "High-distress terms found (e.g. fear, threats, isolation).",
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 2,
+        "action": "Schedule counselling session within 48 hours",
+        "category": "counselling"
+      },
+      {
+        "priority": 2,
+        "action": "Community rehabilitation / social reintegration support",
+        "category": "rehabilitation"
+      }
+    ],
+    "createdAt": "2026-08-25T19:03:22.953Z"
+  },
+  {
+    "id": "258e325e7b3e1a662a",
+    "userId": "3d3548189688431978",
+    "channel": "web_portal",
+    "text": "",
+    "mood": 5,
+    "distressScore": 8,
+    "riskLevel": "low",
+    "breakdown": {
+      "textScore": 20,
+      "moodScore": 0,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 0,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [],
+    "explanation": {
+      "riskLevel": "low",
+      "combinedScore": 8,
+      "reasons": [
+        "No significant distress signals detected in this check-in."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 4,
+        "action": "Continue routine periodic monitoring",
+        "category": "monitoring"
+      }
+    ],
+    "createdAt": "2026-08-28T19:07:29.326Z"
+  },
+  {
+    "id": "4c27ff714ced9673f2",
+    "userId": "3d3548189688431978",
+    "channel": "web_portal",
+    "text": "",
+    "mood": 2,
+    "distressScore": 31,
+    "riskLevel": "low",
+    "breakdown": {
+      "textScore": 20,
+      "moodScore": 75,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 0,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [],
+    "explanation": {
+      "riskLevel": "low",
+      "combinedScore": 31,
+      "reasons": [
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 4,
+        "action": "Continue routine periodic monitoring",
+        "category": "monitoring"
+      }
+    ],
+    "createdAt": "2026-08-28T19:07:37.916Z"
+  },
+  {
+    "id": "98b92bd28247889e8f",
+    "userId": "3d3548189688431978",
+    "channel": "web_portal",
+    "text": "",
+    "mood": 1,
+    "distressScore": 38,
+    "riskLevel": "moderate",
+    "breakdown": {
+      "textScore": 20,
+      "moodScore": 100,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 0,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [],
+    "explanation": {
+      "riskLevel": "moderate",
+      "combinedScore": 38,
+      "reasons": [
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 3,
+        "action": "Schedule routine counselling check-in this week",
+        "category": "counselling"
+      }
+    ],
+    "createdAt": "2026-08-28T19:07:41.445Z"
+  },
+  {
+    "id": "297d24eb613dca0a67",
+    "userId": "3d3548189688431978",
+    "channel": "web_portal",
+    "text": "",
+    "mood": 1,
+    "distressScore": 38,
+    "riskLevel": "moderate",
+    "breakdown": {
+      "textScore": 20,
+      "moodScore": 100,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 0,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [],
+    "explanation": {
+      "riskLevel": "moderate",
+      "combinedScore": 38,
+      "reasons": [
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 3,
+        "action": "Schedule routine counselling check-in this week",
+        "category": "counselling"
+      }
+    ],
+    "createdAt": "2026-08-28T19:07:43.776Z"
+  },
+  {
+    "id": "c4cd73919b6a6e247c",
+    "userId": "3d3548189688431978",
+    "channel": "web_portal",
+    "text": "",
+    "mood": 4,
+    "distressScore": 16,
+    "riskLevel": "low",
+    "breakdown": {
+      "textScore": 20,
+      "moodScore": 25,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 0,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [],
+    "explanation": {
+      "riskLevel": "low",
+      "combinedScore": 16,
+      "reasons": [
+        "No significant distress signals detected in this check-in."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 4,
+        "action": "Continue routine periodic monitoring",
+        "category": "monitoring"
+      }
+    ],
+    "createdAt": "2026-08-28T19:07:45.827Z"
+  },
+  {
+    "id": "8ee5be258c90c0e1d4",
+    "userId": "3d3548189688431978",
+    "channel": "sms",
+    "text": "i feel like crying. i'm under stress",
+    "mood": 2,
+    "distressScore": 37,
+    "riskLevel": "moderate",
+    "breakdown": {
+      "textScore": 35,
+      "moodScore": 75,
+      "engagementPenalty": 0,
+      "voiceStressLevel": 0,
+      "weights": {
+        "text": 0.4,
+        "mood": 0.3,
+        "engagement": 0.15,
+        "voice": 0.15
+      }
+    },
+    "matchedSignals": [
+      {
+        "term": "crying",
+        "category": "high_distress"
+      }
+    ],
+    "explanation": {
+      "riskLevel": "moderate",
+      "combinedScore": 37,
+      "reasons": [
+        "High-distress terms found (e.g. fear, threats, isolation).",
+        "Self-reported mood indicates low wellbeing."
+      ]
+    },
+    "recommendations": [
+      {
+        "priority": 3,
+        "action": "Schedule routine counselling check-in this week",
+        "category": "counselling"
+      }
+    ],
+    "createdAt": "2026-08-28T19:08:34.646Z"
+  }
+]

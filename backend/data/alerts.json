@@ -1,0 +1,74 @@
+[
+  {
+    "id": "9bb967a677e94c7b22",
+    "userId": "38431d48c08b8c7256",
+    "checkinId": "cda267cb4040feb30b",
+    "riskLevel": "high",
+    "distressScore": 67,
+    "status": "open",
+    "assignedTo": null,
+    "notes": "",
+    "createdAt": "2026-08-19T19:03:22.829Z",
+    "resolvedAt": null
+  },
+  {
+    "id": "bd964e76a1fdecb2e6",
+    "userId": "38431d48c08b8c7256",
+    "checkinId": "4c080afbf666557849",
+    "riskLevel": "high",
+    "distressScore": 59,
+    "status": "open",
+    "assignedTo": null,
+    "notes": "",
+    "createdAt": "2026-08-25T19:03:22.836Z",
+    "resolvedAt": null
+  },
+  {
+    "id": "e3d7c0a80a99bab1c9",
+    "userId": "06595f5ac5759f5d52",
+    "checkinId": "bd7f37f11774a3db4f",
+    "riskLevel": "high",
+    "distressScore": 72,
+    "status": "open",
+    "assignedTo": null,
+    "notes": "",
+    "createdAt": "2026-08-19T19:03:22.888Z",
+    "resolvedAt": null
+  },
+  {
+    "id": "13669657d8a35ea3cc",
+    "userId": "06595f5ac5759f5d52",
+    "checkinId": "3a6a287d619bcdfca4",
+    "riskLevel": "high",
+    "distressScore": 64,
+    "status": "open",
+    "assignedTo": null,
+    "notes": "",
+    "createdAt": "2026-08-25T19:03:22.896Z",
+    "resolvedAt": null
+  },
+  {
+    "id": "48d2b2aec777e3d5b3",
+    "userId": "8a1a5ab858e287e090",
+    "checkinId": "9ad49964e4350fd8c1",
+    "riskLevel": "high",
+    "distressScore": 67,
+    "status": "open",
+    "assignedTo": null,
+    "notes": "",
+    "createdAt": "2026-08-19T19:03:22.947Z",
+    "resolvedAt": null
+  },
+  {
+    "id": "09aaee10409010bde6",
+    "userId": "8a1a5ab858e287e090",
+    "checkinId": "6fe9e4d7220caf8927",
+    "riskLevel": "high",
+    "distressScore": 59,
+    "status": "open",
+    "assignedTo": null,
+    "notes": "",
+    "createdAt": "2026-08-25T19:03:22.953Z",
+    "resolvedAt": null
+  }
+]

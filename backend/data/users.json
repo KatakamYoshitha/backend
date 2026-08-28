@@ -1,0 +1,69 @@
+[
+  {
+    "id": "df05e97d93cf5e17e6",
+    "name": "District Administrator",
+    "phone": "9000000001",
+    "role": "admin",
+    "district": "HQ",
+    "state": "HQ",
+    "caseType": "N/A",
+    "passwordHash": "a952f3e0019d33cf218fe10e52de8781:8d8ade7a35e295575b14df0b5eea12982388e34b05401da7de2ead01305916274f8f83baa1df75a40dbea761b5cbb04fde1b39d66b95971886da82dd3eb20469",
+    "createdAt": "2026-08-28T19:03:22.730Z"
+  },
+  {
+    "id": "6934d686007bc15309",
+    "name": "Dr. Meera Counsellor",
+    "phone": "9000000002",
+    "role": "counsellor",
+    "district": "HQ",
+    "state": "HQ",
+    "caseType": "N/A",
+    "passwordHash": "d0ea7d7b2fbaaa240db79f115fc76c17:5f1c9cf5b666bacd8ffc0d566b8b5624f74465213e10a994463caf89af81aec1c3ce20fb0fb1be0b20b690d798c1aa762841e7a69ae5bee04968355caf410b27",
+    "createdAt": "2026-08-28T19:03:22.776Z"
+  },
+  {
+    "id": "38431d48c08b8c7256",
+    "name": "Victim A (Demo)",
+    "phone": "9000000010",
+    "role": "victim",
+    "district": "Krishna",
+    "state": "Andhra Pradesh",
+    "caseType": "Atrocity - Assault",
+    "passwordHash": "d3f0692d7a354043573f0b4c0cb78917:85233b37c255d9a55e4e52edd067c9abc18e5dcbe6de34ef31fa54dd146a4f51e0bcdfe77a9ffeef817dc7a369a665d4169f9af7562ac78ac6e7ef96a83dc615",
+    "createdAt": "2026-08-28T19:03:22.821Z"
+  },
+  {
+    "id": "06595f5ac5759f5d52",
+    "name": "Victim B (Demo)",
+    "phone": "9000000011",
+    "role": "victim",
+    "district": "Guntur",
+    "state": "Andhra Pradesh",
+    "caseType": "Witness Intimidation",
+    "passwordHash": "2b16eff2912f2a5fb66f35fb3d17d10f:f1d8b6eea5768a4af1cbff591e9aa1b1b9fc29f42f61c75b4ec622da70c5ea05821f00110bc8d516868f5ce30bba776f65e5b92723b8cde5c8ae0be914f714c6",
+    "createdAt": "2026-08-28T19:03:22.879Z"
+  },
+  {
+    "id": "8a1a5ab858e287e090",
+    "name": "Victim C (Demo)",
+    "phone": "9000000012",
+    "role": "victim",
+    "district": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "caseType": "Caste-based violence",
+    "passwordHash": "abe613473fb78fae01a2bfb038ae5c89:3c2be9af3d8ce512909cad7164b196b372fae2ec99c05cbc6518c8c883ba4c4baab972eabbe88858a98cf5b383345d682c32f2edd4e1c491abf1cb945a42e1a4",
+    "createdAt": "2026-08-28T19:03:22.940Z"
+  },
+  {
+    "id": "3d3548189688431978",
+    "name": "yk",
+    "phone": "7416720300",
+    "role": "victim",
+    "district": "ntr",
+    "state": "ap",
+    "caseType": "Other",
+    "language": "en",
+    "passwordHash": "3ac574698c629678b98212aa04c0bc46:26e488ed3ac79fcf96c50cef2e5a81d1c8a64ef5929d1d882611c6cd001f5c4764bd986f84fec42cdadff5617edb06de4cb69cd75f85da5ee32b081412923f99",
+    "createdAt": "2026-08-28T19:07:09.297Z"
+  }
+]
